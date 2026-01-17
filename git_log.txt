@@ -1,0 +1,1 @@
+"Git Log vocˆ obtem o ponteiro da ordem dos commits, podendo retornar ou adiantar um commit" 
