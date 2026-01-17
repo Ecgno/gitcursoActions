@@ -1,0 +1,1 @@
+"git revert <id> Cria novo commit onde apresenta o arquivo sem as altera‡äes feitas. Seria como se voltasse um commit criando um novo" 

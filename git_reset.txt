@@ -1,0 +1,1 @@
+"git reset ele remove o ultimo commit, voc~e perde o arquivo  Comando git reset -hard <id> volta o commit para o id selecionado e deleta todo resto" 
