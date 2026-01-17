@@ -1,0 +1,1 @@
+"antes de deletar uma branch ‚ necess rio verificar se j  est  merged em outra, se quiser for‡ar a¡ utilizar git branch -D <name>, capital D" 
