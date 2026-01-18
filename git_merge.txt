@@ -1,0 +1,1 @@
+"PAra gerar o merge vocˆ dentro da branch desejada usa o comando git merge <branch que conte£do ser  adicionado a branch atual" 
