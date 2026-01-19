@@ -1,0 +1,1 @@
+"git pull pega os itens que estiverem relacionados ao link, vinculado a branch" 
